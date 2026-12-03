@@ -1,0 +1,5 @@
+clickhouse-connect
+fastapi
+uvicorn
+requests
+urllib3
